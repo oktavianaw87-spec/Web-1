@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .form-container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 400px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      text-align: center;
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 25px;
+      font-weight: normal;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .input-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .input-group {
+      flex: 1;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #007bff;
+    }
+
+    .checkbox-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 10px;
+      margin-bottom: 15px;
+    }
+
+    .checkbox-group label {
+      font-weight: normal;
+    }
+
+    .terms {
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      background-color: #000;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Event Registration Form</h1>
+    <h3>Please fill out the form below to register for the event.</h3>
+
+    <!-- NAME -->
+    <div class="input-row">
+      <div class="input-group">
+        <label for="john">John</label>
+        <input type="text" id="john" placeholder="John">
+      </div>
+      <div class="input-group">
+        <label for="deo">Deo</label>
+        <input type="text" id="deo" placeholder="Deo">
+      </div>
+    </div>
+    
+    <div class="row">
+      <div class="input-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="john.doe@example.com">
+      </div>
+      <div class="input-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="+1 (555) 123-4567">
+      </div>
+    </div>
+    
+    <label for="country">Country</label>
+    <select id="classLevel">
+      <option>Select Country</option>
+      <option>2020</option>
+      <option>2021</option>
+      <option>2022</option>
+    </select>
+        <label for="date of birth"></label>
+        
+  
+       
+
+    <div class="row">
+    <label>T-Shirt Size </label>
+    </div>
+    <div class="checkbox-group">
+      <label><input type="checkbox">Small</label>
+      <label><input type="checkbox">Large</label>
+      <label><input type="checkbox">Medium</label>
+      <label><input type="checkbox">Extra Large</label>
+       </div>
+      
+      
+      <h2>Emergancy Content Information</h2>
+      <div class="row">
+      <label for="">Emergancy Contact Name</label>
+       <input type="text"placeholder="Jane Smith"
+       required="">
+      </div>
+      <div class="row">
+     <label for="">Emergancy Contact Phone Number</label>
+     <input type="tel"placeholder="+1 (555) 123-4567"
+     required="">
+       </div>
+
+    <div class="terms">
+      <label><input type="checkbox"> I agree to the terms and conditions of this event</label>
+    </div>
+    
+    <button style="background-color:#007BFF; color: #FFFFFF; padding: 10px 20px; border: none; border-radius: 10px;">
+       Register Now
+    </button>
+ 
+  </div>
+</body>
+</html>

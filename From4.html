@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Volunteer Sign Up Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+        .container {
+            max-width: 400px;
+            background-color: white;
+            padding: 25px;
+            margin: 0 auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            font-weight: bold;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea,
+        input[type="time"] {
+            width: 100%;
+            padding: 8px 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+            color: #555;
+        }
+        input[type="checkbox"] {
+            margin-right: 6px;
+        }
+        .row {
+            display: flex;
+            gap: 10px;
+        }
+        .row > div {
+            flex: 1;
+        }
+            .checkbox-group {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 6px 10px;
+          margin-bottom: 15px;
+    }
+        }
+        .checkbox-group label {
+            font-weight: normal;
+        }
+        textarea {
+            resize: vertical;
+            min-height: 60px;
+        }
+        small {
+            color: #666;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 20px;
+            width: 100%;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .section-title {
+            margin-top: 25px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+            .terms {
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Volunteer Sign Up Form</h2>
+        <p>Please fill out the following form to become a volunteer.</p>
+        <form>
+            <div class="row">
+                <div>
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" />
+                </div>
+                <div>
+                    <label for="lastName">Last Name</label>
+                    <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" />
+                </div>
+            </div>
+            
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" />
+            
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" />
+            
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" placeholder="Select your date of birth" />
+            
+            <label for="role">Preferred Volunteer Role</label>
+            <select id="role" name="role">
+                <option value="" disabled selected>Select your preferred volunteer role</option>
+                <option value="eventSupport">Event Support</option>
+                <option value="fundraising">Fundraising</option>
+                <option value="communityOutreach">Community Outreach</option>
+                <option value="administration">Administration</option>
+            </select>
+
+            <div class="section-title">Availability</div>
+            
+            <label><strong>Days Available</strong><br />
+                <small>Select the days you are available to volunteer.</small>
+            </label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="days" value="Monday"> Monday</label>
+                <label><input type="checkbox" name="days" value="Tuesday"> Tuesday</label>
+                <label><input type="checkbox" name="days" value="Wednesday"> Wednesday</label>
+                <label><input type="checkbox" name="days" value="Thursday"> Thursday</label>
+                <label><input type="checkbox" name="days" value="Friday"> Friday</label>
+                <label><input type="checkbox" name="days" value="Saturday"> Saturday</label>
+                <label><input type="checkbox" name="days" value="Sunday"> Sunday</label>
+            </div>
+            
+            <div class="row" style="margin-top:15px;">
+                <div>
+                    <label for="startTime">Available Start Time</label>
+                    <input type="time" id="startTime" name="startTime" value="09:00">
+                </div>
+                <div>
+                    <label for="Time">Available End Time</label>
+                    <input type="time" id="Time" name="endTime" value="17:00">
+                </div>
+            </div>
+
+            <div class="section-title">Skills and Interests</div>
+            
+            <label for="skillsExperience"><strong>Skills and Experience</strong></label>
+            <textarea id="skillsExperience" name="skillsExperience" placeholder="Enter your skills and experience."></textarea>
+            <small>Please describe your skills and experience, if any, that would be relevant to the volunteer role.</small>
+            
+            <div class="section-title">Interests</div>
+                <small>Select your interests.</small>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="interests" value="Animals"> Animals</label>
+                <label><input type="checkbox" name="interests" value="Children"> Children</label>
+                <label><input type="checkbox" name="interests" value="Elderly"> Elderly</label>
+                <label><input type="checkbox" name="interests" value="Environment"> Environment</label>
+                <label><input type="checkbox" name="interests" value="Health"> Health</label>
+                <label><input type="checkbox" name="interests" value="Homelessness"> Homelessness</label>
+                <label><input type="checkbox" name="interests" value="Poverty"> Poverty</label>
+            </div>
+
+            <label style="margin-top: 15px;">
+                <input type="checkbox" name="terms" required>
+                I agree to the terms and conditions of the volunteer program.
+            </label>
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
